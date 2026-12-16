@@ -38,7 +38,7 @@ stop_id,stop_code,stop_name,tts_stop_name,stop_desc,stop_lat,stop_lon,zone_id,st
 9621,9621,Graham Middle School (NB),Graham Middle School Northbound,Northbound,37.382042343518,-122.086002274222,,,0,,,1,,
 9620,9620,El Camino Real/Sylvan (NB),El Camino Ree-yal Sylvan Northbound,Northbound,37.377065,-122.063268,,,0,,,1,,
 9619,9619,El Camino Real/Sylvan (SB),El Camino Ree-yal Sylvan Southbound,Southbound,37.3772951341544,-122.063343835772,,,0,,,1,,
-9618,9618,El Camino Hospital,,,37.369497,-122.079413,,,0,,,1,,
+9618,9618,El Camino Hospital,,,37.3695855097306,-122.079591582286,,,0,,,1,,
 9617,9617,Cuesta/Miramonte (EB),Questa Mira-montee Eastbound,Eastbound,37.373616,-122.086458,,,0,,,1,,
 9616,9616,Cuesta/Miramonte (NB),Questa Mira-montee Northbound,Northbound,37.3740696236913,-122.086941953373,,,0,,,1,,
 9615,9615,Cuesta/Grant,Questa Grant,,37.3736554199278,-122.078429087137,,,0,,,1,,
